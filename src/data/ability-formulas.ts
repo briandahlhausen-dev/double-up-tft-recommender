@@ -448,7 +448,7 @@ export const ABILITY_FORMULAS: Record<string, AbilityFormula> = {
 };
 
 /** When this module was last regenerated. */
-export const ABILITY_FORMULAS_UPDATED_AT = "2026-11-23T23:23:06.024Z";
+export const ABILITY_FORMULAS_UPDATED_AT = "2026-12-01T01:00:41.949Z";
 /** Provenance string. */
 export const ABILITY_FORMULAS_SOURCE = "manual+authored:claude-opus-4.7+claude-cli";
 
